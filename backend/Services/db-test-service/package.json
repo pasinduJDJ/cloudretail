@@ -1,0 +1,15 @@
+{
+    "name": "db-test-service",
+    "version": "1.0.0",
+    "description": "DynamoDB connectivity test Lambda for CloudRetail",
+    "main": "src/handler.js",
+    "type": "commonjs",
+    "dependencies": {
+        "@aws-sdk/client-dynamodb": "^3.500.0",
+        "@aws-sdk/lib-dynamodb": "^3.500.0"
+    },
+    "scripts": {
+        "build": "npm install --omit=dev",
+        "zip": "npm run build && tar -a -c -f function.zip src node_modules package.json"
+    }
+}

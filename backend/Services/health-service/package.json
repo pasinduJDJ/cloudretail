@@ -1,0 +1,13 @@
+{
+    "name": "health-service",
+    "version": "1.0.0",
+    "description": "CloudRetail health check Lambda",
+    "main": "src/handler.js",
+    "type": "commonjs",
+    "scripts": {
+        "zip": "bestzip function.zip src package.json"
+    },
+    "devDependencies": {
+        "bestzip": "^2.2.1"
+    }
+}

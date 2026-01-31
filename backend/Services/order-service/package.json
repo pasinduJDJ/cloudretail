@@ -1,0 +1,15 @@
+{
+    "name": "cloudretail-order-service",
+    "version": "1.0.0",
+    "main": "src/handler.js",
+    "type": "commonjs",
+    "dependencies": {
+        "@aws-sdk/client-dynamodb": "^3.600.0",
+        "@aws-sdk/lib-dynamodb": "^3.600.0",
+        "@aws-sdk/client-eventbridge": "^3.600.0"
+    },
+    "scripts": {
+        "build": "npm install --omit=dev",
+        "zip": "npm run build && tar -a -c -f function.zip src node_modules package.json"
+    }
+}
